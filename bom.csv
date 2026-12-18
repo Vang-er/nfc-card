@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0603,1,190n,
+"D2, D3",0805,2,LED,
+"J1, J2, J3",PinHeader_1x01_P2.54mm_Vertical,3,Conn_01x01_Pin,
+R1,0603,1,47ohm,
+U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403
