@@ -1117,10 +1117,16 @@
 		)
 	)
 	(junction
-		(at 95.25 91.44)
+		(at 91.44 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "23e02bba-029f-45a6-af53-8d0c205065cf")
+	)
+	(junction
+		(at 95.25 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27c746bc-ff06-47ae-9c4c-5c88643393f7")
 	)
 	(junction
 		(at 104.14 76.2)
@@ -1134,6 +1140,12 @@
 		(color 0 0 0 0)
 		(uuid "b958bbf9-195d-4cb1-8878-8af52083317a")
 	)
+	(junction
+		(at 95.25 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c83430ad-a44e-420e-b840-498ec252da64")
+	)
 	(wire
 		(pts
 			(xy 110.49 76.2) (xy 116.84 76.2)
@@ -1143,6 +1155,16 @@
 			(type default)
 		)
 		(uuid "0d4a7472-e365-4619-9766-daf7e9abfa4a")
+	)
+	(wire
+		(pts
+			(xy 91.44 83.82) (xy 95.25 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e6e628c-b042-47bd-8941-a2b0507a739b")
 	)
 	(wire
 		(pts
@@ -1176,6 +1198,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 91.44) (xy 104.14 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2be72d39-01cb-4b88-a9a8-07b2f07b5a2b")
+	)
+	(wire
+		(pts
 			(xy 104.14 91.44) (xy 104.14 83.82)
 		)
 		(stroke
@@ -1186,7 +1218,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 91.44) (xy 104.14 91.44)
+			(xy 87.63 91.44) (xy 95.25 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1294,10 +1326,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0b51227f-8f6b-4240-a08b-3f11ae01565b")
 		(property "Reference" "J2"
-			(at 62.865 60.96 0)
+			(at 54.61 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1445,7 +1476,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 95.25 87.63 90)
+		(at 91.44 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1456,7 +1487,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f5b3617-2ebf-49d5-a124-a4e33b0fd4ba")
 		(property "Reference" "D2"
-			(at 99.06 87.9474 90)
+			(at 95.25 87.9474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1467,7 +1498,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 99.06 90.4874 90)
+			(at 95.25 90.4874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1478,7 +1509,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 95.25 87.63 0)
+			(at 91.44 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1489,7 +1520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 87.63 0)
+			(at 91.44 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1500,7 +1531,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 95.25 87.63 0)
+			(at 91.44 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1511,7 +1542,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 95.25 87.63 0)
+			(at 91.44 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1769,10 +1800,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8d269399-fe86-4d89-b54b-236fec432440")
 		(property "Reference" "J1"
-			(at 62.865 68.58 0)
+			(at 57.15 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1919,6 +1949,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 95.25 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e8aee147-b95e-402b-a66f-7250fa2b12a3")
+		(property "Reference" "D3"
+			(at 99.06 87.9474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 99.06 90.4874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 95.25 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 95.25 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 95.25 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b264836f-f33a-4423-9ff7-ffc75412d451")
+		)
+		(pin "1"
+			(uuid "a37ad458-32e0-4e06-99e6-0fa6540234d0")
+		)
+		(instances
+			(project "NFC-business-card-PCB"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
 		(at 62.23 71.12 0)
 		(unit 1)
@@ -1928,10 +2051,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ec264cff-1404-4c6a-a40c-0db576cad5ac")
 		(property "Reference" "J3"
-			(at 62.865 66.04 0)
+			(at 52.07 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1941,7 +2063,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 62.865 68.58 0)
+			(at 62.23 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
