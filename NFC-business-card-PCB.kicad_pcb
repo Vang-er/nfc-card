@@ -1766,7 +1766,7 @@
 			(uuid "993355e5-8828-4b2b-89c7-1f2bfdc0e231")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -6 -11.5 90)
+			(at -5 0.75 90)
 			(layer "F.Fab")
 			(uuid "411f8d3d-0d58-44bf-9ba3-42403e6ec4ae")
 			(effects
