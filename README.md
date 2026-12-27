@@ -11,4 +11,6 @@ it is a simple nfc pcb card based on NT3H2111W0FHKH
 yeah it is on a cat shape + i made it look sad and typed in Arabic of meaning of "leave me alone or i gonna f*ck you up"
 ## screenshots
 
-<img src="readme%20assets/Screen"/>
+<img src="readme/1.png"/>
+<img src="readme/2.png"/>
+<img src="readme/3.png"/>
